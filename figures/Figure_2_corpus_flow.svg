@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="739.8pt" height="679.68pt" viewBox="0 0 739.8 679.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-31T18:00:51.407677</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 679.68 
+L 739.8 679.68 
+L 739.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 67.464 102.074713 
+L 292.896 102.074713 
+Q 299.592 102.074713 299.592 95.132661 
+L 299.592 58.108383 
+Q 299.592 51.16633 292.896 51.16633 
+L 67.464 51.16633 
+Q 60.768 51.16633 60.768 58.108383 
+L 60.768 95.132661 
+Q 60.768 102.074713 67.464 102.074713 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #eef4fb; stroke: #1d4e89; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 413.424 102.074713 
+L 638.856 102.074713 
+Q 645.552 102.074713 645.552 95.132661 
+L 645.552 58.108383 
+Q 645.552 51.16633 638.856 51.16633 
+L 413.424 51.16633 
+Q 406.728 51.16633 406.728 58.108383 
+L 406.728 95.132661 
+Q 406.728 102.074713 413.424 102.074713 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #eef4fb; stroke: #1d4e89; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 179.064 183.065322 
+L 449.136 183.065322 
+Q 455.832 183.065322 455.832 176.12327 
+L 455.832 144.884035 
+Q 455.832 137.941983 449.136 137.941983 
+L 179.064 137.941983 
+Q 172.368 137.941983 172.368 144.884035 
+L 172.368 176.12327 
+Q 172.368 183.065322 179.064 183.065322 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #f3f4f6; stroke: #6b7280; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 525.024 188.850365 
+L 694.656 188.850365 
+Q 701.352 188.850365 701.352 181.908313 
+L 701.352 139.098991 
+Q 701.352 132.156939 694.656 132.156939 
+L 525.024 132.156939 
+Q 518.328 132.156939 518.328 139.098991 
+L 518.328 181.908313 
+Q 518.328 188.850365 525.024 188.850365 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #fdf1ea; stroke: #c2410c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 123.264 281.411061 
+L 504.936 281.411061 
+Q 511.632 281.411061 511.632 274.469009 
+L 511.632 231.659687 
+Q 511.632 224.717635 504.936 224.717635 
+L 123.264 224.717635 
+Q 116.568 224.717635 116.568 231.659687 
+L 116.568 274.469009 
+Q 116.568 281.411061 123.264 281.411061 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #f3f4f6; stroke: #6b7280; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 435.744 356.616626 
+L 694.656 356.616626 
+Q 701.352 356.616626 701.352 349.674574 
+L 701.352 295.295165 
+Q 701.352 288.353113 694.656 288.353113 
+L 435.744 288.353113 
+Q 429.048 288.353113 429.048 295.295165 
+L 429.048 349.674574 
+Q 429.048 356.616626 435.744 356.616626 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #fdf1ea; stroke: #c2410c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 206.964 420.252104 
+L 421.236 420.252104 
+Q 427.932 420.252104 427.932 413.310052 
+L 427.932 387.855861 
+Q 427.932 380.913809 421.236 380.913809 
+L 206.964 380.913809 
+Q 200.268 380.913809 200.268 387.855861 
+L 200.268 413.310052 
+Q 200.268 420.252104 206.964 420.252104 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #f3f4f6; stroke: #6b7280; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 413.424 559.093148 
+L 694.656 559.093148 
+Q 701.352 559.093148 701.352 552.151096 
+L 701.352 451.491339 
+Q 701.352 444.549287 694.656 444.549287 
+L 413.424 444.549287 
+Q 406.728 444.549287 406.728 451.491339 
+L 406.728 552.151096 
+Q 406.728 559.093148 413.424 559.093148 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #fdf1ea; stroke: #c2410c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 151.164 663.22393 
+L 477.036 663.22393 
+Q 483.732 663.22393 483.732 656.281878 
+L 483.732 601.90247 
+Q 483.732 594.960417 477.036 594.960417 
+L 151.164 594.960417 
+Q 144.468 594.960417 144.468 601.90247 
+L 144.468 656.281878 
+Q 144.468 663.22393 151.164 663.22393 
+z
+" clip-path="url(#pc59a56f06a)" style="fill: #dce7f5; stroke: #1d4e89; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-style: italic; font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start; fill: #6b7280" x="12.78" y="39.378391" transform="rotate(-0 12.78 39.378391)">Identification</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(88.537109 72.421865)">Web of Science Core Collection</text>
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(158.313594 89.940507)">n = 293</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(504.460469 70.965458)">Scopus</text>
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(504.273594 89.940507)">n = 215</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(219.811406 155.020229)">Records imported into BibFusion</text>
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(292.233594 173.823638)">n = 508</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 182.058788 103.340686 
+Q 227.61158 120.008926 271.064468 135.90879 
+" style="fill: none; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 265.53997 130.053884 
+L 271.064468 135.90879 
+L 263.065844 136.815445 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 524.180836 103.059449 
+Q 442.438633 120.008631 362.885927 136.503824 
+" style="fill: none; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 370.666878 138.567024 
+L 362.885927 136.503824 
+L 369.205058 131.516982 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(550.325703 148.379482)">WoS–Scopus duplicates</text>
+    <text style="font-size: 11px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(557.872734 163.348183)">merged by BibFusion</text>
+    <text style="font-size: 11px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(591.337656 179.25876)">n = 132</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 458.386798 160.503652 
+Q 487.079859 160.503652 513.536853 160.503652 
+" style="fill: none; stroke: #c2410c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 506.336853 156.903652 
+L 513.536853 160.503652 
+L 506.336853 164.103652 
+z
+" style="fill: #c2410c; stroke: #c2410c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-style: italic; font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start; fill: #6b7280" x="12.78" y="224.499783" transform="rotate(-0 12.78 224.499783)">Integration</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(223.433008 239.286882)">Unique documents after merging</text>
+    <text style="font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(293.074609 257.367082)">n = 376</text>
+    <text style="font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(180.976953 273.306657)">both = 132 · WoS only = 161 · Scopus only = 83</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 314.1 185.645852 
+Q 314.1 203.893978 314.1 219.906036 
+" style="fill: none; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 317.7 212.706036 
+L 314.1 219.906036 
+L 310.5 212.706036 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start; fill: #6b7280" x="12.78" y="328.630565" transform="rotate(-0 12.78 328.630565)">Audit</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(519.974453 301.987748)">Excluded (n = 10)</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(473.058945 317.634149)">• Probable duplicates without DOI: 2</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(478.183633 333.283246)">• Final year 2026 (early access): 7</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(501.181836 348.932343)">• Retracted publication: 1</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 314.1 283.991415 
+Q 314.1 331.162228 314.1 376.096972 
+" style="fill: none; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 317.7 368.896972 
+L 314.1 376.096972 
+L 310.5 368.896972 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 316.100289 322.48487 
+Q 371.29534 322.48487 424.254323 322.48487 
+" style="fill: none; stroke: #c2410c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 417.054323 318.88487 
+L 424.254323 322.48487 
+L 417.054323 326.08487 
+z
+" style="fill: #c2410c; stroke: #c2410c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(261.354531 396.384299)">Records screened</text>
+    <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(292.233594 413.902942)">n = 366</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #6b7280" transform="translate(12.78 425.97729)">Topical</text>
+    <text style="font-style: italic; font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #6b7280" transform="translate(12.78 439.545405)">screening</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(476.001719 465.672304)">Excluded as off-topic (n = 265)</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(475.970273 481.3214)">• WOM not a central topic: 166</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(459.024844 496.970497)">• No entrepreneurial/SME context: 59</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(482.351875 512.619594)">• Outside the study topic: 24</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(472.443906 528.268691)">• Reviews used only as data: 15</text>
+    <text style="font-size: 11.5px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(465.734375 543.917787)">• Editorial digest without authors: 1</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 314.1 422.829898 
+Q 314.1 504.713005 314.1 584.360044 
+" style="fill: none; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 317.7 577.160044 
+L 314.1 584.360044 
+L 310.5 577.160044 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 316.097735 501.821217 
+Q 360.134683 501.821217 401.935564 501.821217 
+" style="fill: none; stroke: #c2410c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 394.735564 498.221217 
+L 401.935564 501.821217 
+L 394.735564 505.421217 
+z
+" style="fill: #c2410c; stroke: #c2410c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 12.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start; fill: #6b7280" x="12.78" y="623.667783" transform="rotate(-0 12.78 623.667783)">Inclusion</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 14px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(238.637812 613.661412)">Final analytical corpus</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(209.24875 632.712486)">n = 101 documents (2015–2025)</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: Arial, 'Liberation Sans', sans-serif; fill: #1f2937" transform="translate(202.488281 651.763561)">396 author identifiers (BibFusion)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc59a56f06a">
+   <rect x="7.2" y="7.2" width="725.4" height="665.28"/>
+  </clipPath>
+ </defs>
+</svg>
