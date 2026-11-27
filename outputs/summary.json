@@ -1,0 +1,180 @@
+{
+ "documents": 101,
+ "citations": 2039,
+ "citations_mean": 20.2,
+ "citations_median": 9.0,
+ "uncited": 7,
+ "h_index": 24,
+ "cagr_3yr_means": 16.6,
+ "docs_2015_2019": 22,
+ "docs_2020_2025": 79,
+ "pct_since_2020": 78.2,
+ "docs_2021_2025": [
+  15,
+  15,
+  16,
+  9,
+  16
+ ],
+ "database": {
+  "WoS + Scopus": 57,
+  "WoS": 22,
+  "Scopus": 22
+ },
+ "document_type": {
+  "ARTICLE": 93,
+  "REVIEW": 6,
+  "ARTICLE; EARLY ACCESS": 2
+ },
+ "author_positions": 315,
+ "team_mean": 3.13,
+ "team_median": 3.0,
+ "single_authored": 10,
+ "pct_coauthored": 90.1,
+ "countries": 48,
+ "docs_with_country": 101,
+ "pct_international": 32.7,
+ "journals": 87,
+ "journals_one_doc": 78,
+ "quartiles": {
+  "No SJR": 46,
+  "Q1": 34,
+  "Q2": 10,
+  "Q3": 9,
+  "Q4": 2
+ },
+ "keywords_top": {
+  "WORD OF MOUTH": 23,
+  "EWOM": 23,
+  "SOCIAL MEDIA": 11,
+  "SME": 9,
+  "ENTREPRENEURSHIP": 8,
+  "ONLINE REVIEWS": 7,
+  "START-UP": 6,
+  "PURCHASE INTENTION": 5
+ },
+ "persons": 299,
+ "lotka": {
+  "1": 288,
+  "2": 8,
+  "3": 2,
+  "5": 1
+ },
+ "pct_one_doc": 96.3,
+ "persons_multi": 11,
+ "lotka_mle": {
+  "n": 4.84,
+  "ci95": [
+   4.2,
+   5.63
+  ],
+  "persons": 299
+ },
+ "lotka_ols": {
+  "n": 3.59,
+  "ci95": [
+   0.69,
+   6.49
+  ],
+  "points": 4
+ },
+ "network": {
+  "nodes": 299,
+  "edges": 419,
+  "density": 0.0094,
+  "components": 90,
+  "largest": 10,
+  "pct_largest": 3.3,
+  "isolates": 9,
+  "mean_degree": 2.8,
+  "repeated_ties": 5
+ },
+ "leaders_unique": {
+  "flex": 11,
+  "mod": 8,
+  "res": 1
+ },
+ "leaders_first_year": {
+  "flex": 2021,
+  "mod": 2021,
+  "res": 2022
+ },
+ "leaders_mod_names": [
+  "BING YUAN",
+  "LEO‐PAUL DANA",
+  "MARCELLO M. MARIANI",
+  "NIZAR ALAM HAMDANI",
+  "PAOLO NEIROTTI",
+  "SEBASTIAN ROBLEDO",
+  "YI GRACE JI",
+  "ZIFEI FAY CHEN"
+ ],
+ "leaders_flex_names": [
+  "ALESSANDRO M. PELUSO",
+  "BING YUAN",
+  "ELISABETTA RAGUSEO",
+  "LEO‐PAUL DANA",
+  "LINJUAN RITA MEN",
+  "MARCELLO M. MARIANI",
+  "NIZAR ALAM HAMDANI",
+  "PAOLO NEIROTTI",
+  "SEBASTIAN ROBLEDO",
+  "YI GRACE JI",
+  "ZIFEI FAY CHEN"
+ ],
+ "events": {
+  "flex": {
+   "events": 5,
+   "documents": 3,
+   "years": [
+    2025
+   ],
+   "with_pre": 0,
+   "with_post": 0,
+   "leaders": [
+    "ALESSANDRO M. PELUSO",
+    "BING YUAN",
+    "SEBASTIAN ROBLEDO"
+   ]
+  },
+  "mod": {
+   "events": 5,
+   "documents": 3,
+   "years": [
+    2025
+   ],
+   "with_pre": 0,
+   "with_post": 0,
+   "leaders": [
+    "BING YUAN",
+    "SEBASTIAN ROBLEDO"
+   ]
+  },
+  "res": {
+   "events": 0,
+   "documents": 0,
+   "years": [],
+   "with_pre": 0,
+   "with_post": 0,
+   "leaders": []
+  }
+ },
+ "trajectories": {
+  "persons": 11,
+  "pairs": 16,
+  "unique_later_docs": 11,
+  "pairs_with_initial": 9,
+  "pct_pairs_with_initial": 56.2,
+  "pairs_first_author": 10,
+  "new_coauthor_links": 19,
+  "distinct_new_coauthors": 18
+ },
+ "references": {
+  "docs_with_refs": 92,
+  "pairs": 7079,
+  "distinct": 6211,
+  "mean_per_doc": 76.9,
+  "local_citations": 26,
+  "locally_cited_docs": 14
+ }
+}

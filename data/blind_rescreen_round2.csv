@@ -1,0 +1,51 @@
+ID,SR,decision_human,sample
+N01,"LI YM, 2024, DECIS SUPPORT SYST",Incluir,new_random
+N02,"AROEAN L, 2019, COMPUT HUM BEHAV",Incluir,new_random
+N03,"SALAH B, 2021, APPL SCI-BASEL",Excluir,new_random
+N04,"KAMINSKI J, 2018, J BUS ECON",Incluir,new_random
+N05,"RISIUS M, 2023, ELECTRON MARK",Incluir,new_random
+N06,"BOUCHAREB N, 2025, TOUR HOSP MANAG-CROA",Excluir,new_random
+N07,"RUOKOLAINEN J, 2016, IND MARKET MANAG",Incluir,new_random
+N08,"LEE JY, 2025, INFORM SYST RES",Excluir,new_random
+N09,"SAYYED-ALIKHANI A, 2021, EXPERT SYST APPL",Incluir,new_random
+N10,"HERRANDO C, 2017, ELECTRON COMMER RES",Incluir,new_random
+N11,"MELO AJDVT, 2022, PASOS",Excluir,new_random
+N12,"CAO C, 2022, IEEE ACCESS",Incluir,new_random
+N13,"UKAJ F, 2023, J DISTRIB SCI",Incluir,new_random
+N14,"ECKHARDT JT, 2018, STRATEG ENTREP J",Incluir,new_random
+N15,"FENG H, 2020, INT J IND ORGAN",Incluir,new_random
+N16,"KUHN SW, 2025, J RES MARK ENTREP",Incluir,new_random
+N17,"ESENYEL V, 2019, MANAGE SCI",Incluir,new_random
+N18,"COLES T, 2017, J SUSTAIN TOUR",Excluir,new_random
+N19,"KOSTYK A, 2023, BUS HORIZONS",Excluir,new_random
+N20,"KOPRASERT K, 2024",Incluir,new_random
+N21,"STOYANOV S, 2018, J MANAGE",Incluir,new_random
+N22,"SITAKER M, 2021, J AGRIC FOOD SYST CO",Excluir,new_random
+N23,"AMELIA A, 2022",Incluir,new_random
+N24,"QUIGNON A, 2023, RES POLICY",Excluir,new_random
+N25,"PADILLA-MELENDEZ A, 2020, SUSTAINABILITY-BASEL",Incluir,new_random
+N26,"ALANAZI T, 2023, INT J  DATA  NETW  SCI",Excluir,new_random
+N27,"BURGESS S, 2015, INT J TOUR RES",Excluir,new_random
+N28,"SUBEKTI P, 2020",Excluir,new_random
+N29,"HOANG H, 2023, DATA BRIEF",Incluir,new_random
+N30,"HAYATIN N, 2024, KNOWL INF SYST",Excluir,new_random
+N31,"YUAN B, 2025, J CONSUM BEHAV",Incluir,new_random
+N32,"HAMDANI N, 2018, INT J WEB ENG TECHNOL",Incluir,new_random
+N33,"SHARMA A, 2025",Excluir,new_random
+N34,"SHNEOR R, 2019, J BUS RES",Excluir,new_random
+N35,"GHOURI AM, 2021, TECHNOL FORECAST SOC",Excluir,new_random
+N36,"NURSE S, 2025, URBAN AFF REV",Incluir,new_random
+N37,"CHANDRA Y, 2017, QUAL MARK RES",Excluir,new_random
+N38,"SHARMA S, 2019, INT J ASIAN BUS INF",Excluir,new_random
+N39,"NEIROTTI P, 2021, INFORM MANAGE-AMSTER",Excluir,new_random
+N40,"IP CY, 2025, J DAIRY SCI",Incluir,new_random
+N41,"LUONG TB, 2025, BRIT FOOD J",Incluir,new_random
+N42,"BOCCALI F, 2022, TECHNOL FORECAST SOC",Incluir,new_random
+N43,"PALOS-SANCHEZ P, 2025, SUSTAIN TECHNOL ENTREP",Excluir,new_random
+N44,"CAO Q, 2020, COMPLEX INTELL SYST",Incluir,new_random
+N45,"RAJALAKSHMI A, 2024",Incluir,new_random
+N46,"ABU-TAIEH E, 2022",Excluir,new_random
+N47,"VAN SCHEERS L, 2016",Incluir,new_random
+N48,"GARNER B, 2022, CONSUM BEHAV TOUR HO",Incluir,new_random
+N49,"YUAN B, 2025, SOC BEHAV PERSONAL",Incluir,new_random
+N50,"SCHMUDDE U, 2019, WIT TRANS ECOL ENVIR",Incluir,new_random

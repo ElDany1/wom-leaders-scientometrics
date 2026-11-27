@@ -1,0 +1,19 @@
+ID,SR,decision_human,sample,included,human
+N08,"LEE JY, 2025, INFORM SYST RES",Excluir,new_random,1,0
+N10,"HERRANDO C, 2017, ELECTRON COMMER RES",Incluir,new_random,0,1
+N11,"MELO AJDVT, 2022, PASOS",Excluir,new_random,1,0
+N13,"UKAJ F, 2023, J DISTRIB SCI",Incluir,new_random,0,1
+N14,"ECKHARDT JT, 2018, STRATEG ENTREP J",Incluir,new_random,0,1
+N17,"ESENYEL V, 2019, MANAGE SCI",Incluir,new_random,0,1
+N20,"KOPRASERT K, 2024",Incluir,new_random,0,1
+N23,"AMELIA A, 2022",Incluir,new_random,0,1
+N24,"QUIGNON A, 2023, RES POLICY",Excluir,new_random,1,0
+N25,"PADILLA-MELENDEZ A, 2020, SUSTAINABILITY-BASEL",Incluir,new_random,0,1
+N27,"BURGESS S, 2015, INT J TOUR RES",Excluir,new_random,1,0
+N29,"HOANG H, 2023, DATA BRIEF",Incluir,new_random,0,1
+N36,"NURSE S, 2025, URBAN AFF REV",Incluir,new_random,0,1
+N39,"NEIROTTI P, 2021, INFORM MANAGE-AMSTER",Excluir,new_random,1,0
+N41,"LUONG TB, 2025, BRIT FOOD J",Incluir,new_random,0,1
+N44,"CAO Q, 2020, COMPLEX INTELL SYST",Incluir,new_random,0,1
+N47,"VAN SCHEERS L, 2016",Incluir,new_random,0,1
+N50,"SCHMUDDE U, 2019, WIT TRANS ECOL ENVIR",Incluir,new_random,0,1

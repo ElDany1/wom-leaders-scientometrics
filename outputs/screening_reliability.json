@@ -1,0 +1,32 @@
+{
+ "round1": {
+  "n": 150,
+  "n_definite": 150,
+  "kappa": 0.117,
+  "agree_pct": 58.7,
+  "human_include": 69,
+  "model_include": 15,
+  "disagreements": 62,
+  "confusion": {
+   "human0_model0": 77,
+   "human0_model1": 4,
+   "human1_model0": 58,
+   "human1_model1": 11
+  }
+ },
+ "round2": {
+  "n": 50,
+  "n_definite": 50,
+  "kappa": 0.297,
+  "agree_pct": 64.0,
+  "human_include": 30,
+  "model_include": 22,
+  "disagreements": 18,
+  "confusion": {
+   "human0_model0": 15,
+   "human0_model1": 5,
+   "human1_model0": 13,
+   "human1_model1": 17
+  }
+ }
+}
